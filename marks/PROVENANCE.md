@@ -47,8 +47,11 @@ the `BANNERS` list in `scripts/banners.ts`; add a project there and rerun.
 | `banner/zentinel-<slug>-banner-on-dark.svg` | wordmark orange-400, bar plum-600, label neutral-50 |
 | `banner/zentinel-<slug>-banner-on-light.svg` | wordmark orange-700, bar plum-600, label neutral-50 |
 
-Current slugs: `modsec` ("MODSEC", for `zentinel-modsec`) and `agent-modsec`
-("MODSEC AGENT", for `zentinel-agent-modsec`). The bar text is small by
+Slugs: `modsec` ("MODSEC", for `zentinel-modsec`), and one per
+`zentinel-agent-<x>` repository: "<X> AGENT" for agents, "<LANGUAGE> SDK" for
+the agent SDKs (`scripts/banners.ts` lists them all). A label too long for the
+bar at the default setting is set with less tracking, then smaller, until it
+fits; short labels keep the default exactly. The bar text is small by
 design: use a banner at README-header size (about 64 px tall or more), and
 the shisa mark for anything favicon-sized.
 
