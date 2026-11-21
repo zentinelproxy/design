@@ -38,6 +38,11 @@ Copy the matching template from [`templates/`](templates/) and fill it in.
   never from zentinelproxy.io (site assets move; the 2026-10 restyle removed
   the old `logo-*.svg` and broke the org profile) and never copied into the
   repository.
+- A repository that has a project banner in `marks/banner/` (see
+  `marks/PROVENANCE.md`) uses it instead of the lockup, same `<picture>`
+  pattern with the `-on-dark` / `-on-light` files and `height="64"`. Only
+  repositories with a banner listed in `scripts/banners.ts` do this; every
+  other repository keeps the lockup.
 - `{Name}`: the human name, e.g. "WAF agent", "Go agent SDK", "Zentinel
   control plane". The core repository uses the tagline instead.
 - Link row: the most useful page first. For an agent, its registry page

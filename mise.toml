@@ -20,3 +20,7 @@ run = "deno task marks"
 [tasks.ramps]
 description = "Print the colour ramps derived from the brand accents (does not write tokens.json)"
 run = "deno task ramps"
+
+[tasks.banners]
+description = "Regenerate the project banners (wordmark + plum bar) in marks/banner/ (needs network)"
+run = "deno task banners"

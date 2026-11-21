@@ -33,6 +33,25 @@ curls and outlines turn to mush below ~32 px, see `source/favicon.png`), and
 a stacked lockup. When the redraw lands, put its source in `mark/` and replace
 the `<image>` in `scripts/marks.ts`'s lockup template with its paths.
 
+## Project banners (`banner/`)
+
+The wordmark with a flat plum bar under it that names one project, for
+repositories that should read as their own thing in a README header while
+staying inside the Zentinel mark. Fully vector: both lines are Unbounded 700
+outlined to paths, no font and no raster. `deno task banners` writes them from
+the `BANNERS` list in `scripts/banners.ts`; add a project there and rerun.
+
+| File | What it is |
+|---|---|
+| `banner/zentinel-<slug>-banner.svg` | mono, `currentColor`; the label is knocked out of the bar |
+| `banner/zentinel-<slug>-banner-on-dark.svg` | wordmark orange-400, bar plum-600, label neutral-50 |
+| `banner/zentinel-<slug>-banner-on-light.svg` | wordmark orange-700, bar plum-600, label neutral-50 |
+
+Current slugs: `modsec` ("MODSEC", for `zentinel-modsec`) and `agent-modsec`
+("MODSEC AGENT", for `zentinel-agent-modsec`). The bar text is small by
+design: use a banner at README-header size (about 64 px tall or more), and
+the shisa mark for anything favicon-sized.
+
 ## Sources (`source/`)
 
 Copied byte-for-byte, nothing re-encoded.
