@@ -15,8 +15,8 @@ Copy the matching template from [`templates/`](templates/) and fill it in.
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/lockup/zentinel-lockup-dark.svg">
-      <img alt="Zentinel" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/lockup/zentinel-lockup-light.svg" height="52">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/{repo}-dark.webp">
+      <img alt="{Name}: {banner headline}" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/{repo}-light.webp">
     </picture>
   </a>
 </p>
@@ -34,15 +34,16 @@ Copy the matching template from [`templates/`](templates/) and fill it in.
 </p>
 ```
 
-- The lockup is always loaded from this repository's `main` by absolute URL,
+- The banner is always loaded from this repository's `main` by absolute URL,
   never from zentinelproxy.io (site assets move; the 2026-10 restyle removed
   the old `logo-*.svg` and broke the org profile) and never copied into the
   repository.
-- A repository that has a project banner in `marks/banner/` (see
-  `marks/PROVENANCE.md`) uses it instead of the lockup, same `<picture>`
-  pattern with the `-on-dark` / `-on-light` files and `height="64"`. Only
-  repositories with a banner listed in `scripts/banners.ts` do this; every
-  other repository keeps the lockup.
+- Every repository has a pair in `marks/readme/`, named after the repository:
+  `<repo>-dark.webp` and `<repo>-light.webp` (see `marks/PROVENANCE.md`). The
+  org profile uses the pair of `zentinel`. A new repository uses the lockup
+  (`marks/lockup/zentinel-lockup-{dark,light}.svg`, `height="52"`) until its
+  banner exists.
+- The `alt` text names the repository and repeats the banner's headline.
 - `{Name}`: the human name, e.g. "WAF agent", "Go agent SDK", "Zentinel
   control plane". The core repository uses the tagline instead.
 - Link row: the most useful page first. For an agent, its registry page
