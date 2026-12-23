@@ -33,7 +33,20 @@ curls and outlines turn to mush below ~32 px, see `source/favicon.png`), and
 a stacked lockup. When the redraw lands, put its source in `mark/` and replace
 the `<image>` in `scripts/marks.ts`'s lockup template with its paths.
 
+## README banners (`readme/`)
+
+One pair per repository, `<repo>-dark.webp` and `<repo>-light.webp`, 2048 x 640:
+the lockup, the repository's short name, a two-line headline and a few facts,
+on the dark and light grounds of `tokens.json`. Set in Unbounded and Atkinson
+Hyperlegible, drawn as HTML and captured with headless Chrome; the generator is
+not in this repository. `zentinel` shows the shisa gate from zentinelproxy.io,
+the others the mascot disc in `mark/`. The headlines follow each README: when a
+README's claim changes, redraw its banner.
+
 ## Project banners (`banner/`)
+
+READMEs used these until 2026-12; the banners in `readme/` replace them there.
+
 
 The wordmark with a flat plum bar under it that names one project, for
 repositories that should read as their own thing in a README header while

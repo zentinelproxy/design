@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="marks/lockup/zentinel-lockup-dark.svg">
-      <img alt="Zentinel" src="marks/lockup/zentinel-lockup-light.svg" height="52">
+      <source media="(prefers-color-scheme: dark)" srcset="marks/readme/design-dark.webp">
+      <img alt="Zentinel design tokens: One look for every Zentinel site." src="marks/readme/design-light.webp">
     </picture>
   </a>
 </p>
